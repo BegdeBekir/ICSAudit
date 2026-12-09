@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icsaudit"
+version = "1.0.0"
+description = "Industrial protocols have no authentication: whoever reaches a PLC can write it or stop it. ICSAudit shows which ones the IT network reaches, with vendor, model, firmware and plant names — using only the identification requests the vendors' own tools send."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "ics", "scada", "ot", "plc", "modbus", "s7", "bacnet", "ethernet-ip"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/ICSAudit"
+Issues = "https://github.com/BegdeBekir/ICSAudit/issues"
+
+[project.scripts]
+icsaudit = "icsaudit.cli:main"
+
+[tool.setuptools]
+packages = ["icsaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
