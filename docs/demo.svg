@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1225" height="402" viewBox="0 0 1225 402" role="img" aria-label="icsaudit — network lab (Samba AD + services)">
+<rect width="1225" height="402" rx="10" fill="#0d1117"/>
+<rect width="1225" height="30" rx="10" fill="#161b22"/><rect y="20" width="1225" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="612" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">icsaudit — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">icsaudit --from scan.json</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">HOST        PORT   PROTOCOL           DEVICE                                           FIRMWARE   NAMES</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">----------  -----  -----------------  -----------------------------------------------  ---------  ---------------------------------------------------…</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">10.77.0.50  502    Modbus/TCP         Schneider Electric BMX P34 2020                  v2.70      unit 0</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">10.77.0.50  102    Siemens S7comm     CPU 1214C DC/DC/DC 6ES7 214-1AG40-0XB0           V4.2.1     system_name=PLC_LINE3, module_name=CPU 1214C DC/DC/…</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">10.77.0.50  44818  EtherNet/IP (CIP)  Rockwell Automation / Allen-Bradley 1756-EN2T/D  11.002     serial 0x60c2a1b3, device ip 10.77.0.50</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">10.77.0.50  47808  BACnet/IP          Johnson Controls MS-NAE5510-2                    9.0.7      instance=260001, object_name=AHU-Floor3, location=H…</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">10.77.0.50  2404   IEC 60870-5-104    IEC 104 station                                             answers TESTFR (TESTFR con)</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">10.77.0.50  1911   Niagara Fox        Tridium Station                                  4.4.73.24  station=HQ_Building, host_name=BMS-SRV01, os=Window…</tspan></text>
+<text x="20" y="251"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET            FINDING</tspan></text>
+<text x="20" y="269"><tspan fill="#484f58">--------  ----------------  -----------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="287"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.50:102    Siemens S7comm device reachable: CPU 1214C DC/DC/DC 6ES7 214-1AG40-0XB0</tspan></text>
+<text x="20" y="305"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.50:502    Modbus/TCP device reachable: Schneider Electric BMX P34 2020</tspan></text>
+<text x="20" y="323"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.50:2404   IEC 60870-5-104 device reachable: IEC 104 station</tspan></text>
+<text x="20" y="341"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.50:44818  EtherNet/IP (CIP) device reachable: Rockwell Automation / Allen-Bradley 1756-EN2T/D</tspan></text>
+<text x="20" y="359"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.50:47808  BACnet/IP device reachable: Johnson Controls MS-NAE5510-2</tspan></text>
+<text x="20" y="377"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.50:1911   Niagara Fox device reachable: Tridium Station</tspan></text>
+</g>
+</svg>

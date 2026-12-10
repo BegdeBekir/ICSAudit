@@ -4,6 +4,10 @@
 
 **Industrial protocols have no authentication: whoever reaches a PLC can write it or stop it. ICSAudit shows which ones the IT network reaches, with vendor, model, firmware and plant names — using only the identification requests the vendors' own tools send.**
 
+![ICSAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Per host ICSAudit sends one identification request per protocol — the same requests as Nmap's `modbus-discover`,
 `s7-info`, `enip-info`, `bacnet-info`, `omron-info` and `fox-info`:
 
